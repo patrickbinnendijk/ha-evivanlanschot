@@ -62,4 +62,4 @@ earlier. Attributes:
 | `fund_id` | The fund id used by the API |
 | `price_date` | The date the price applies to |
 
-This project is not affiliated with Evi van Lanschot. The name and icon are the property of their owner.
+This project is not affiliated with Evi van Lanschot. The name is the property of its owner.
