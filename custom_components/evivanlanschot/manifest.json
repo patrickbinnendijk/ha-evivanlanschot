@@ -1,0 +1,13 @@
+{
+  "domain": "evivanlanschot",
+  "name": "Evi van Lanschot",
+  "codeowners": ["@patrickbinnendijk"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/patrickbinnendijk/ha-evivanlanschot",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/patrickbinnendijk/ha-evivanlanschot/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

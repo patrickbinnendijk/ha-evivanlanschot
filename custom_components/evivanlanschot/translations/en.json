@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select a fund",
+        "description": "Choose the fund you want to follow. Add the integration again to follow more funds.",
+        "data": { "fund_id": "Fund" }
+      }
+    },
+    "abort": {
+      "all_funds_configured": "All available funds have already been added.",
+      "already_configured": "This fund has already been added.",
+      "cannot_connect": "The list of funds could not be retrieved from Evi van Lanschot. Try again later."
+    }
+  },
+  "entity": { "sensor": { "price": { "name": "Price" } } }
+}

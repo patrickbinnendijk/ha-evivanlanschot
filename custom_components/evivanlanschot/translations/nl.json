@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kies een fonds",
+        "description": "Kies het fonds dat je wilt volgen. Voeg de integratie nogmaals toe om meer fondsen te volgen.",
+        "data": { "fund_id": "Fonds" }
+      }
+    },
+    "abort": {
+      "all_funds_configured": "Alle beschikbare fondsen zijn al toegevoegd.",
+      "already_configured": "Dit fonds is al toegevoegd.",
+      "cannot_connect": "De lijst met fondsen kon niet worden opgehaald bij Evi van Lanschot. Probeer het later opnieuw."
+    }
+  },
+  "entity": { "sensor": { "price": { "name": "Koers" } } }
+}
