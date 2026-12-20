@@ -62,13 +62,4 @@ earlier. Attributes:
 | `fund_id` | The fund id used by the API |
 | `price_date` | The date the price applies to |
 
-## Development
-
-```
-pip install -r requirements_test.txt
-pytest
-```
-
-The Home Assistant test tools do not support Windows; use Linux, macOS or WSL.
-
 This project is not affiliated with Evi van Lanschot. The name and icon are the property of their owner.
